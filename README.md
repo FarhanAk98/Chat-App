@@ -49,17 +49,6 @@ The app is a single-page React client talking to one **GraphQL endpoint** (`/gra
 
 ---
 
-## 📸 Screenshots
-
-> _Add a few screenshots or a short GIF here — login, the friends list, and a live conversation. This is the first thing a visitor looks at, so it's worth doing._
->
-> ```markdown
-> ![Login](docs/login.png)
-> ![Chat](docs/chat.png)
-> ```
-
----
-
 ## 🚀 Getting started
 
 ### Prerequisites
