@@ -1,5 +1,22 @@
-*{
-    font-family: "Kanit", sans-serif;
-    color: white;
-    user-select: none;
+/* ---- Theme palette (dark) ---- */
+:root {
+  --bg: #0f172a;          /* app background (slate-900) */
+  --surface: #1e293b;     /* panels: sidebar, header, input bar */
+  --surface-2: #273449;   /* inputs, cards */
+  --surface-3: #334155;   /* elevated / selected, received bubble */
+  --border: #334155;      /* hairlines */
+  --text: #e2e8f0;        /* primary text */
+  --text-dim: #94a3b8;    /* secondary text */
+  --accent: #79d7be;      /* mint accent (buttons, active) */
+  --accent-hover: #5bc0a8;
+  --accent-contrast: #0f172a; /* dark text on accent */
+  --sent: #79d7be;        /* sent message bubble */
+  --received: #334155;    /* received message bubble */
+  --danger: #f87171;      /* errors */
+}
+
+* {
+  font-family: "Kanit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  user-select: none;
 }

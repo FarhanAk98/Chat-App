@@ -1,44 +1,98 @@
-#friendRequest{
-    position: absolute;
-    right: 0;
-    top: 0;
-    height: 100%;
-    background-color: var(--color-three);
-    border-radius: 5px;
-    box-sizing: border-box;
-    padding: 5px;
-    transition: 0.5s transform;
+#friendRequest {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 266px;
+  background-color: var(--surface);
+  border-left: 1px solid var(--border);
+  box-sizing: border-box;
+  padding: 12px;
+  transition: 0.4s transform;
 }
 
-#friendRequest input, #friendRequest button{
-    border: 0;
+#friendRequest > button {
+  border: 0;
+  background-color: var(--surface-3);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  margin-bottom: 12px;
 }
 
-#search input[type=text]{
-    border: 0;
-    border-radius: 0;
-    width: 200px;
-    height: 25px;
+#friendRequest input, #friendRequest button {
+  border: 0;
 }
 
-#search input[type=text]:focus{
-    outline: none;
+#search {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
 }
 
-#search input[type=submit]{
-    height: 27px;
-    border: none;
+#search input[type=text] {
+  border: 0;
+  border-radius: 8px;
+  width: 100%;
+  height: 34px;
+  padding: 0 10px;
+  background-color: var(--surface-2);
+  color: var(--text);
 }
 
-#available{
-    grid-row: 2/3;
+#search input[type=text]:focus {
+  outline: none;
 }
 
-.user{
-    width: 100%;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: space-between;
-    background-color: var(--color-three);
-    padding: 10px 0px;
+#search input[type=submit] {
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  padding: 0 14px;
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#available {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.user {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--surface-2);
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.user label {
+  color: var(--text);
+}
+
+.user input[type=submit] {
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#available > button {
+  background-color: var(--surface-3);
+  color: var(--text);
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  margin-top: 4px;
 }

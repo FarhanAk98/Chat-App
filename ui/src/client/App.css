@@ -1,45 +1,50 @@
-:root{
-    --color-one: #213555;
-    --color-two: #C62300;
-    --color-three: #79D7BE;
-    --color-four: #D8C4B6;
-    --color-five: #F5EFE7;
-    --color-seven: #F14A00;
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
 }
 
-button, input{
-    color: black;
+button, input, textarea {
+  font-family: inherit;
 }
 
-body{
-    margin: 0;
-    background-color: var(--color-one);
+#topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
 
-#topBar{
-    display: flex;
-    justify-content: space-between;
-    padding-left: 20px;
+#topBar h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
 }
 
-#logout{
-    font-size: x-large;
-    border: 0;
-    background-color: var(--color-six);
-    padding: 10px;
+#logout {
+  font-size: 1rem;
+  border: 0;
+  border-radius: 8px;
+  background-color: var(--surface-3);
+  color: var(--text);
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: background-color .15s;
 }
 
-#logout:hover{
-    background-color: var(--color-three);
+#logout:hover {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
 }
 
-h1{
-    text-align: center;
-    margin: 0;
+h1 {
+  text-align: center;
+  margin: 0;
 }
 
-main{
-    position: relative;
-    overflow-x: hidden;
-    border: 1px solid black;
+main {
+  position: relative;
+  overflow-x: hidden;
+  border: 0;
 }

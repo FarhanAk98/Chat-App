@@ -4,5 +4,6 @@ node_modules/
 
 # Ignore .env file
 **/.env
+env.env
 .env.local
 .env.production
