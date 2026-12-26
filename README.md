@@ -2,9 +2,7 @@
 
 A full-stack, real-time **one-on-one chat application** built on a **GraphQL API**, **MongoDB**, and **live pub/sub messaging**. Users register, search for and add friends, and exchange messages that appear instantly — with sensitive data encrypted at rest.
 
-> 🔗 **Live demo:** _add your Vercel URL here_
->
-> 📸 _Screenshots in the [Screenshots](#-screenshots) section below_
+> 🔗 **Live demo:** [_add your Vercel URL here_](https://chat-app-sigma-ten-21.vercel.app/)
 
 ---
 
